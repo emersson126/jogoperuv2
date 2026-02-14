@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JOGO - Modo Carrera</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/styles.css" rel="stylesheet">
+
+</head>
+<body class="text-white bg-noise">
+
+  <nav class="container py-4">
+    <div class="d-flex align-items-center justify-content-between">
+      <a href="index.html" class="d-flex align-items-center gap-3 text-decoration-none text-white">
+        <img src="assets/logo.png" alt="JOGO" width="56" height="56">
+      </a>
+
+      <button id="menuBtn" class="btn btn-outline-light d-md-none">Menú</button>
+
+      <ul class="d-none d-md-flex list-unstyled mb-0 gap-4 text-uppercase small" style="letter-spacing:.25em;">
+        <li><a class="text-white-50 text-decoration-none" href="index.html">Inicio</a></li>
+        <li><a class="text-white text-decoration-none fw-semibold" href="campeonatos.html">Campeonatos <span style="color:var(--jogo-red)">▼</span></a></li>
+        <li><a class="text-white-50 text-decoration-none" href="modo-carrera.html">Modo carrera <span style="color:var(--jogo-red)">▼</span></a></li>
+        <li><a class="text-white-50 text-decoration-none border-bottom border-white pb-1" href="index.html#contacto">Contáctanos</a></li>
+      </ul>
+    </div>
+
+    <div id="mobileMenu" class="d-none mt-3">
+      <div class="bg-dark bg-opacity-75 border border-white border-opacity-10 rounded-4 p-3">
+        <a class="d-block py-2 text-decoration-none text-white" href="index.html">Inicio</a>
+        <a class="d-block py-2 text-decoration-none text-white fw-semibold" href="campeonatos.html">Campeonatos</a>
+        <a class="d-block py-2 text-decoration-none text-white" href="modo-carrera.html">Modo carrera</a>
+        <a class="d-block py-2 text-decoration-none text-white" href="index.html#contacto">Contáctanos</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <!-- Top card slider -->
+    <section class="torneo-slider overflow-hidden rounded-5 border border-white border-opacity-10 shadow-lg position-relative" id="torneoSlider">
+      <img src="assets/torneo_historia_1.png" class="torneo-slide active" alt="Torneo 1">
+      <img src="assets/torneo_historia_2.png" class="torneo-slide" alt="Torneo 2">
+      <img src="assets/torneo_historia_3.png" class="torneo-slide" alt="Torneo 3">
+      <img src="assets/torneo_historia_4.png" class="torneo-slide" alt="Torneo 4">
+
+      <button class="torneo-arrow torneo-arrow--left" id="torneoLeft" aria-label="Anterior">&#10094;</button>
+      <button class="torneo-arrow torneo-arrow--right" id="torneoRight" aria-label="Siguiente">&#10095;</button>
+
+      <div class="position-absolute bottom-0 start-50 translate-middle-x mb-3 d-flex gap-2" style="z-index:3;">
+        <button class="dot active" data-torneo-slide="0" aria-label="Slide 1"></button>
+        <button class="dot" data-torneo-slide="1" aria-label="Slide 2"></button>
+        <button class="dot" data-torneo-slide="2" aria-label="Slide 3"></button>
+        <button class="dot" data-torneo-slide="3" aria-label="Slide 4"></button>
+      </div>
+    </section>
+
+  </main>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/app.js"></script>
+
+</body>
+</html>
